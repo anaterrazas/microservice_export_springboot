@@ -1,0 +1,52 @@
+{
+  "classes": {
+    "bad36217-78ce-4e71-9b85-73bd20732cbc": {
+      "id": "bad36217-78ce-4e71-9b85-73bd20732cbc",
+      "x": 241,
+      "y": 39,
+      "w": 170,
+      "h": 76,
+      "name": "persona",
+      "attributes": [
+        {
+          "vis": "+",
+          "name": "nombre",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    },
+    "b81d4476-5c64-41ad-92de-24e6280f2438": {
+      "id": "b81d4476-5c64-41ad-92de-24e6280f2438",
+      "x": 416,
+      "y": 253,
+      "w": 170,
+      "h": 92,
+      "name": "cliente",
+      "attributes": [
+        {
+          "vis": "+",
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "vis": "+",
+          "name": "apellido",
+          "type": "string"
+        }
+      ],
+      "methods": []
+    }
+  },
+  "links": {
+    "b9700a90-303a-42bb-9ff3-a90e45294006": {
+      "id": "b9700a90-303a-42bb-9ff3-a90e45294006",
+      "kind": "Associate",
+      "sourceId": "bad36217-78ce-4e71-9b85-73bd20732cbc",
+      "targetId": "b81d4476-5c64-41ad-92de-24e6280f2438",
+      "labels": {},
+      "anchorSrc": null,
+      "anchorTgt": null
+    }
+  }
+}
